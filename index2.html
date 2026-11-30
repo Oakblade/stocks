@@ -217,8 +217,8 @@
             for (const s of stocks) {
                 const nameCell = `
                     <td>
-                        <strong>${escapeHtml(s.ticker)}</strong>
-                        <span class="ticker-sub" title="${escapeHtml(s.name)}">${escapeHtml(s.name)}</span>
+                        ${escapeHtml(s.ticker)}
+                        <span class="ticker-sub" title="${escapeHtml(s.name)}"><strong>${escapeHtml(s.name)}</strong></span>
                     </td>
                     <td class="text-right" style="vertical-align: middle;">
                         ${isNaN(s.buy) ? `<span style="color: var(--muted);">–</span>` : `${s.buy.toFixed(2)} kr`}
